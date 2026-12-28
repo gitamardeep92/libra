@@ -3034,7 +3034,7 @@ function Billing({ library }) {
             <div style={{position:"absolute",top:0,left:0,right:0,height:3,background:"linear-gradient(90deg,var(--accent),var(--accent2))"}}/> 
             <span className="badge badge-accent" style={{marginBottom:12,display:"inline-block"}}>Most Popular</span>
             <div style={{fontFamily:"'Playfair Display',serif",fontSize:18,fontWeight:700,marginBottom:4}}>Monthly Plan</div>
-            <div style={{fontSize:32,fontWeight:800,color:"var(--accent)",marginBottom:4}}>₹1,000<span style={{fontSize:13,fontWeight:400,color:"var(--text3)"}}>/month</span></div>
+            <div style={{fontSize:32,fontWeight:800,color:"var(--accent)",marginBottom:4}}>₹299<span style={{fontSize:13,fontWeight:400,color:"var(--text3)"}}>/month</span></div>
             <div style={{fontSize:13,color:"var(--text3)",marginBottom:16}}>Full access · Cancel anytime</div>
             <ul style={{listStyle:"none",display:"flex",flexDirection:"column",gap:8,marginBottom:20}}>
               {["Unlimited students","All features included","Seat map & shifts","WhatsApp reminders","Priority support"].map(f=>(
@@ -3043,25 +3043,25 @@ function Billing({ library }) {
                 </li>
               ))}
             </ul>
-            <a href={waUrl("Monthly ₹1,000/month")} target="_blank" rel="noreferrer"
+            <a href={waUrl("Monthly ₹299/month")} target="_blank" rel="noreferrer"
               style={{display:"flex",alignItems:"center",justifyContent:"center",gap:8,background:"#25D366",color:"#fff",fontWeight:700,fontSize:14,padding:"11px",borderRadius:9,textDecoration:"none"}}>
               💬 Activate via WhatsApp
             </a>
           </div>
           {/* Annual */}
           <div className="card" style={{borderColor:"var(--gold)"}}>
-            <span className="badge badge-gold" style={{marginBottom:12,display:"inline-block"}}>Save ₹3,000</span>
+            <span className="badge badge-gold" style={{marginBottom:12,display:"inline-block"}}>Save ₹589</span>
             <div style={{fontFamily:"'Playfair Display',serif",fontSize:18,fontWeight:700,marginBottom:4}}>Annual Plan</div>
-            <div style={{fontSize:32,fontWeight:800,color:"var(--gold)",marginBottom:4}}>₹9,000<span style={{fontSize:13,fontWeight:400,color:"var(--text3)"}}>/year</span></div>
-            <div style={{fontSize:13,color:"var(--text3)",marginBottom:16}}>Best value · ₹750/month effective</div>
+            <div style={{fontSize:32,fontWeight:800,color:"var(--gold)",marginBottom:4}}>₹2,999<span style={{fontSize:13,fontWeight:400,color:"var(--text3)"}}>/year</span></div>
+            <div style={{fontSize:13,color:"var(--text3)",marginBottom:16}}>Best value · ₹250/month effective</div>
             <ul style={{listStyle:"none",display:"flex",flexDirection:"column",gap:8,marginBottom:20}}>
-              {["Everything in Monthly","Save ₹3,000/year","Dedicated support","Setup assistance","Invoice & GST receipt"].map(f=>(
+              {["Everything in Monthly","Save ₹589/year","Dedicated support","Setup assistance","Invoice & GST receipt"].map(f=>(
                 <li key={f} style={{display:"flex",alignItems:"center",gap:8,fontSize:13,color:"var(--text2)"}}>
                   <span style={{color:"var(--green)",fontWeight:800}}>✓</span>{f}
                 </li>
               ))}
             </ul>
-            <a href={waUrl("Annual ₹9,000/year")} target="_blank" rel="noreferrer"
+            <a href={waUrl("Annual ₹2,999/year")} target="_blank" rel="noreferrer"
               style={{display:"flex",alignItems:"center",justifyContent:"center",gap:8,background:"#25D366",color:"#fff",fontWeight:700,fontSize:14,padding:"11px",borderRadius:9,textDecoration:"none"}}>
               💬 Activate via WhatsApp
             </a>

@@ -232,8 +232,8 @@ END $$;
 INSERT INTO saas_plans (name, price, duration_days, description, is_trial, is_active)
 SELECT * FROM (VALUES
   ('Free Trial',   0,    14, '14-day free trial with full access', TRUE,  TRUE),
-  ('Monthly',      1000, 30, 'Full access — ₹1000/month',          FALSE, TRUE),
-  ('Annual',       9000, 365,'Full access — ₹9000/year (save ₹3000)', FALSE, TRUE)
+  ('Monthly',      299, 30, 'Full access — ₹299/month',          FALSE, TRUE),
+  ('Annual',       2999, 365,'Full access — ₹2999/year (save ₹589)', FALSE, TRUE)
 ) AS v(name, price, duration_days, description, is_trial, is_active)
 WHERE NOT EXISTS (SELECT 1 FROM saas_plans LIMIT 1);
 

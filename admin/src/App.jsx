@@ -608,7 +608,7 @@ function Payments() {
   const [saving, setSaving]   = useState(false);
   const [error, setError]     = useState("");
   const [success, setSuccess] = useState("");
-  const [form, setForm]       = useState({ libraryId:"", planId:"", planName:"Monthly", amount:"1000", paymentMethod:"manual", couponCode:"", notes:"" });
+  const [form, setForm]       = useState({ libraryId:"", planId:"", planName:"Monthly", amount:"299", paymentMethod:"manual", couponCode:"", notes:"" });
   const set = (k,v) => setForm(p=>({...p,[k]:v}));
 
   const load = useCallback(async () => {
@@ -630,7 +630,7 @@ function Payments() {
       const r = await api.addPayment({ ...form, amount: Number(form.amount) });
       setSuccess(`Payment recorded! Invoice: ${r.invoiceNumber}. Final amount: ${fmt(r.finalAmount)}${r.discountAmount>0?` (Discount: ${fmt(r.discountAmount)})`:""}`);
       setShowModal(false);
-      setForm({ libraryId:"", planId:"", planName:"Monthly", amount:"1000", paymentMethod:"manual", couponCode:"", notes:"" });
+      setForm({ libraryId:"", planId:"", planName:"Monthly", amount:"299", paymentMethod:"manual", couponCode:"", notes:"" });
       load();
       setTimeout(()=>setSuccess(""),5000);
     } catch(e) { setError(e.message); }
@@ -976,7 +976,7 @@ function Marketing() {
 Example:
 📚 Secure your seat today at our library!
 🕐 Morning, Evening & Full-day shifts available
-💰 Starting at just ₹500/month
+💰 Starting at just ₹299/month
 
 📞 Call us or visit in person
 #library #study #success`}
@@ -1141,7 +1141,7 @@ Example:
 
 Great news from LibraryDesk!
 
-We're offering a special discount this month — ₹1,000/month for full access to everything.
+We're offering a special discount this month — ₹299/month for full access to everything.
 
 Reply YES to activate your account for {library}.
 
@@ -1163,7 +1163,7 @@ Reply to activate!
 www.librarydesk.in`],
                     ["⏰ Trial Ending", `Hi {name}, your free trial for {library} is ending soon!
 
-Don't lose access to your library management tools. Activate for just ₹1,000/month.
+Don't lose access to your library management tools. Activate for just ₹299/month.
 
 Contact us to continue!
 www.librarydesk.in`],
@@ -1494,9 +1494,9 @@ function Plans() {
       </div>
       <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:14}}>
         {loading ? <Spinner/> : plans.map(p=>(
-          <div key={p.id} className="card" style={{borderColor:p.is_trial?"var(--accent)":p.price>=9000?"var(--gold)":"var(--border)"}}>
+          <div key={p.id} className="card" style={{borderColor:p.is_trial?"var(--accent)":p.duration_days>=365?"var(--gold)":"var(--border)"}}>
             <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",marginBottom:12}}>
-              <span className={`badge ${p.is_trial?"badge-accent":p.price>=9000?"badge-gold":"badge-green"}`}>{p.is_trial?"Trial":p.price>=9000?"Annual":"Monthly"}</span>
+              <span className={`badge ${p.is_trial?"badge-accent":p.duration_days>=365?"badge-gold":"badge-green"}`}>{p.is_trial?"Trial":p.duration_days>=365?"Annual":"Monthly"}</span>
               <span className={`badge ${p.is_active?"badge-green":"badge-gray"}`}>{p.is_active?"Active":"Inactive"}</span>
             </div>
             <div style={{fontFamily:"var(--font-display)",fontSize:18,fontWeight:800,marginBottom:4}}>{p.name}</div>
